@@ -1,0 +1,6 @@
+﻿.env
+.venv/
+__pycache__/
+samples/*
+!samples/.gitkeep
+*_recognized.json

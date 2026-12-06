@@ -1,0 +1,6 @@
+name = "accounting-doc-gemini-proxy"
+main = "src/index.js"
+compatibility_date = "2026-11-12"
+
+[secrets]
+required = ["GEMINI_API_KEY", "APP_TOKEN"]

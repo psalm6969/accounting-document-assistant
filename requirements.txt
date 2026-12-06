@@ -1,0 +1,2 @@
+# Install only for PDF input. Image files need no packages.
+PyMuPDF>=1.24.0
